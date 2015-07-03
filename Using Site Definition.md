@@ -10,8 +10,8 @@ Release 3.3.0 introduces possibility to describe site layout using an xml file. 
 
 <bsc:site
     xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'
-    xmlns:bsc='http://code.google.com/p/maven-confluence-plugin'
-    xsi:schemaLocation='http://code.google.com/p/maven-confluence-plugin http://maven-confluence-plugin.googlecode.com/files/site-schema-3.4.0.xsd'>
+    xmlns:bsc='https://github.com/bsorrentino/maven-confluence-plugin'
+    xsi:schemaLocation='https://github.com/bsorrentino/maven-confluence-plugin https://raw.githubusercontent.com/bsorrentino/maven-confluence-plugin/master/schemas/site-schema-3.4.0.xsd'>
     <home name="" uri="">
 
         <attachment name="" uri="" comment="" contentType="" version=""></attachment>
