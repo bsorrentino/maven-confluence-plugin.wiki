@@ -1,11 +1,10 @@
-#What's new in 3.3.0 release
 
 # Introduction #
 
-The new 3.3.0 release introduces possibility to describe site layout using an xml file. Put your **site.xml** in **${basedir}/src/site/confluence** folder following the [site schema](http://maven-confluence-plugin.googlecode.com/files/site-schema-3.4.0.xsd) available in download section. To simplify understanding, below there is a simple site descriptor template
+Release 3.3.0 introduces possibility to describe site layout using an xml file. Put your **site.xml** in **${basedir}/src/site/confluence** folder following the [site schema](https://raw.githubusercontent.com/bsorrentino/maven-confluence-plugin/master/schemas/site-schema-3.4.0.xsd) available in download section. To simplify understanding, below there is a simple site descriptor template
 
 ## Template ##
-```
+```xml
 
 <?xml version="1.0" encoding="UTF-8"?>
 
@@ -14,7 +13,7 @@ The new 3.3.0 release introduces possibility to describe site layout using an xm
     xmlns:bsc='http://code.google.com/p/maven-confluence-plugin'
     xsi:schemaLocation='http://code.google.com/p/maven-confluence-plugin http://maven-confluence-plugin.googlecode.com/files/site-schema-3.4.0.xsd'>
     <home name="" uri="">
-       
+
         <attachment name="" uri="" comment="" contentType="" version=""></attachment>
         <attachment name="" uri="" comment="" contentType="" version=""></attachment>
 
@@ -31,7 +30,7 @@ The new 3.3.0 release introduces possibility to describe site layout using an xm
             <child name="" uri=""></child>
 
        </child>
-       
+
         <child name="" uri=""></child>
 
     </home>
@@ -79,6 +78,3 @@ The **uri** attribute could refer to
 > > We can refer to resource using **classpath** schema. (e.g. ` classpath:page.confluence `)
   * Network resource
 > > We can refer to resource using **http** scheme. (e.g. ` http://www.thesite.com/page.confluence `)
-
-
-
