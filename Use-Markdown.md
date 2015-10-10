@@ -1,3 +1,9 @@
+
+To use markdown it is enough to specify a **.md** file in the **site's uri**. 
+
+Below the supported format:
+
+
 ### Header
 ```
 # h1
@@ -6,7 +12,7 @@
 #### h4
 ......
 ```
-### Format
+### Text Format
 
 #### strikethrough
 ``` ~~Mistaken text.~~ ```
