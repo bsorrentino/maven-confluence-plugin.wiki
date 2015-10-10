@@ -2,7 +2,7 @@
 ### Image 
 
 #### External image
-`![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")`
+`![alt](https://github.com/bsorrentino/..../raw/images/icon48.png "Title")`
 
 #### Confluence specific
 `![ ](${pageTitle}^image-name.png )`
