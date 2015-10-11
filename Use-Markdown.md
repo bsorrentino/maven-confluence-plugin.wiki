@@ -1,3 +1,4 @@
+## Usage
 
 To use markdown it is enough to specify a **.md** file in the **site's uri**. 
 
