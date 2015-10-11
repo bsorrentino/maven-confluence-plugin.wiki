@@ -18,7 +18,10 @@ Below the supported format:
 ``` ~~Mistaken text.~~ ```
 
 #### bold
-``` **This is bold** ```
+``` **Bold text** ```
+
+#### italic
+``` _Italic text_ ```
 
 ### Bullet List
 
